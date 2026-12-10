@@ -5,28 +5,57 @@
 
 [Open on LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) · **Hard** · **2** approaches
 
-See the LeetCode problem for the statement and examples.
+Given two sorted arrays, find the median of the combined elements. The output is a floating-point number representing the median value.
 
 ## Approach comparison
 
 | Approach | Language | Time | Space |
 | :--- | :--- | :--- | :--- |
-| 1 · Original solution | Java | Pending | Pending |
+| 1 · Median of Two Sorted Arrays | Java | O((m + n) log(m + n)), where m and n are the lengths of nums1 and nums2, due to sorting the combined array. | O(m + n) auxiliary space to store the combined array of size m + n. |
 | 2 · Binary Search on Partition | Java | Pending | Pending |
 
 ## Walkthroughs
 
 ### Java · [View solution](solution.java)
 
-#### Approach 1 · Original solution
+#### Approach 1 · Median of Two Sorted Arrays
 
-Study notes pending. The accepted code is already saved in the solution file.
+> **Key idea:** Combine both arrays into a single array, sort the combined array, and compute the median based on the total length.
+
+The solution allocates a new array of size equal to the sum of both input lengths. It copies elements from nums1 and nums2 into this combined array using System.arraycopy. Then, it sorts the array using Arrays.sort. Finally, it checks if the total length is even or odd to return the correct median value.
+
+<details>
+<summary>Walk through the approach</summary>
+
+**Dry run**
+
+nums1 = \[1, 3\], nums2 = \[2\]. arr = \[1, 3, 2\]. After sorting, arr = \[1, 2, 3\]. n = 3 (odd). Returns arr\[3/2\] = arr\[1\] = 2.0.
+
+**Execution flow**
+
+```mermaid
+flowchart TD
+  start(["Start"])
+  step0["Create a new array with a capacity equal to the sum of the lengths of nums1 and nums2."]
+  step1["Copy all elements from nums1 and nums2 into the new array."]
+  step2["Sort the combined array in ascending order."]
+  step3["Check if the total length of the array is even or odd."]
+  step4["Calculate and return the median using the middle element or the average of the two middle"]
+  finish(["Done"])
+  start --> step0 --> step1 --> step2 --> step3 --> step4 --> finish
+```
+
+**Trade-off**
+
+Extremely simple to implement, but violates the optimal O(log(min(m, n))) time complexity requirement for this problem.
+
+</details>
 
 #### Approach 2 · Binary Search on Partition
 
 Study notes pending. The accepted code is already saved in the solution file.
 
-<!-- lc-pusher-records:problem eyJ0aXRsZSI6Ik1lZGlhbiBvZiBUd28gU29ydGVkIEFycmF5cyIsImRpZmZpY3VsdHkiOiJIYXJkIiwib3ZlcnZpZXciOiIiLCJub3RlcyI6e319 -->
+<!-- lc-pusher-records:problem eyJ0aXRsZSI6Ik1lZGlhbiBvZiBUd28gU29ydGVkIEFycmF5cyIsImRpZmZpY3VsdHkiOiJIYXJkIiwib3ZlcnZpZXciOiJHaXZlbiB0d28gc29ydGVkIGFycmF5cywgZmluZCB0aGUgbWVkaWFuIG9mIHRoZSBjb21iaW5lZCBlbGVtZW50cy4gVGhlIG91dHB1dCBpcyBhIGZsb2F0aW5nLXBvaW50IG51bWJlciByZXByZXNlbnRpbmcgdGhlIG1lZGlhbiB2YWx1ZS4iLCJub3RlcyI6eyI0M2IwODUxODg0M2ZiOTJiNzQ0NWNkZjcxZDk4ZmU4MjBlNDFhYTk4ZDJkMGNkNTZmNjI3M2NiZGI3M2EzNGU1Ijp7InNjaGVtYSI6MiwibmFtZSI6Ik1lZGlhbiBvZiBUd28gU29ydGVkIEFycmF5cyIsInByb2JsZW1PdmVydmlldyI6IkdpdmVuIHR3byBzb3J0ZWQgYXJyYXlzLCBmaW5kIHRoZSBtZWRpYW4gb2YgdGhlIGNvbWJpbmVkIGVsZW1lbnRzLiBUaGUgb3V0cHV0IGlzIGEgZmxvYXRpbmctcG9pbnQgbnVtYmVyIHJlcHJlc2VudGluZyB0aGUgbWVkaWFuIHZhbHVlLiIsImlkZWEiOiJDb21iaW5lIGJvdGggYXJyYXlzIGludG8gYSBzaW5nbGUgYXJyYXksIHNvcnQgdGhlIGNvbWJpbmVkIGFycmF5LCBhbmQgY29tcHV0ZSB0aGUgbWVkaWFuIGJhc2VkIG9uIHRoZSB0b3RhbCBsZW5ndGguIiwiZXhwbGFuYXRpb24iOiJUaGUgc29sdXRpb24gYWxsb2NhdGVzIGEgbmV3IGFycmF5IG9mIHNpemUgZXF1YWwgdG8gdGhlIHN1bSBvZiBib3RoIGlucHV0IGxlbmd0aHMuIEl0IGNvcGllcyBlbGVtZW50cyBmcm9tIG51bXMxIGFuZCBudW1zMiBpbnRvIHRoaXMgY29tYmluZWQgYXJyYXkgdXNpbmcgU3lzdGVtLmFycmF5Y29weS4gVGhlbiwgaXQgc29ydHMgdGhlIGFycmF5IHVzaW5nIEFycmF5cy5zb3J0LiBGaW5hbGx5LCBpdCBjaGVja3MgaWYgdGhlIHRvdGFsIGxlbmd0aCBpcyBldmVuIG9yIG9kZCB0byByZXR1cm4gdGhlIGNvcnJlY3QgbWVkaWFuIHZhbHVlLiIsInRyYWNlIjoibnVtczEgPSBbMSwgM10sIG51bXMyID0gWzJdLiBhcnIgPSBbMSwgMywgMl0uIEFmdGVyIHNvcnRpbmcsIGFyciA9IFsxLCAyLCAzXS4gbiA9IDMgKG9kZCkuIFJldHVybnMgYXJyWzMvMl0gPSBhcnJbMV0gPSAyLjAuIiwidGltZSI6Ik8oKG0gKyBuKSBsb2cobSArIG4pKSwgd2hlcmUgbSBhbmQgbiBhcmUgdGhlIGxlbmd0aHMgb2YgbnVtczEgYW5kIG51bXMyLCBkdWUgdG8gc29ydGluZyB0aGUgY29tYmluZWQgYXJyYXkuIiwic3BhY2UiOiJPKG0gKyBuKSBhdXhpbGlhcnkgc3BhY2UgdG8gc3RvcmUgdGhlIGNvbWJpbmVkIGFycmF5IG9mIHNpemUgbSArIG4uIiwidHJhZGVvZmYiOiJFeHRyZW1lbHkgc2ltcGxlIHRvIGltcGxlbWVudCwgYnV0IHZpb2xhdGVzIHRoZSBvcHRpbWFsIE8obG9nKG1pbihtLCBuKSkpIHRpbWUgY29tcGxleGl0eSByZXF1aXJlbWVudCBmb3IgdGhpcyBwcm9ibGVtLiIsInN0ZXBzIjpbIkNyZWF0ZSBhIG5ldyBhcnJheSB3aXRoIGEgY2FwYWNpdHkgZXF1YWwgdG8gdGhlIHN1bSBvZiB0aGUgbGVuZ3RocyBvZiBudW1zMSBhbmQgbnVtczIuIiwiQ29weSBhbGwgZWxlbWVudHMgZnJvbSBudW1zMSBhbmQgbnVtczIgaW50byB0aGUgbmV3IGFycmF5LiIsIlNvcnQgdGhlIGNvbWJpbmVkIGFycmF5IGluIGFzY2VuZGluZyBvcmRlci4iLCJDaGVjayBpZiB0aGUgdG90YWwgbGVuZ3RoIG9mIHRoZSBhcnJheSBpcyBldmVuIG9yIG9kZC4iLCJDYWxjdWxhdGUgYW5kIHJldHVybiB0aGUgbWVkaWFuIHVzaW5nIHRoZSBtaWRkbGUgZWxlbWVudCBvciB0aGUgYXZlcmFnZSBvZiB0aGUgdHdvIG1pZGRsZSAiXX19fQ== -->
 <!-- lc-pusher:problem:end -->
 
 <details>

@@ -1,19 +1,34 @@
 # LeetCode Solutions
 
 <!-- lc-pusher:dashboard:start -->
+## Solution Atlas
+
+A study archive for revisiting working solutions and comparing approaches.
+
+[Profile stats](#leetcode-in-numbers) · [Solutions](#solution-library) · [Practice log](#practice-log)
+
 ## LeetCode in numbers
 
-[@25A35A0535](https://leetcode.com/u/25A35A0535/) · Snapshot: 2026-12-10
+[![LeetCode: 328 solved · 168 Easy · 115 Medium · 45 Hard](assets/leetcode-pusher-stats.svg)](https://leetcode.com/u/25A35A0535/)
 
-![Solved: 328](https://img.shields.io/badge/Solved-328-644ec4?style=flat-square) ![Easy: 168](https://img.shields.io/badge/Easy-168-087f5b?style=flat-square) ![Medium: 115](https://img.shields.io/badge/Medium-115-9a5b08?style=flat-square) ![Hard: 45](https://img.shields.io/badge/Hard-45-b42350?style=flat-square)
+[@25A35A0535](https://leetcode.com/u/25A35A0535/) · All-time LeetCode totals · Snapshot 2026-12-10
 
-These are all-time solved counts from the LeetCode profile, not just solutions saved in this repository.
+## Solution library
 
-## GitHub study log
+[![Search solutions](https://img.shields.io/badge/SEARCH-SOLUTION%20ATLAS-6550c3?style=for-the-badge)](https://kstramyasri.github.io/leetcode-solutions/)
 
-![Problems: 2](https://img.shields.io/badge/Problems-2-6550c3?style=flat-square) ![Languages: 1](https://img.shields.io/badge/Languages-1-246895?style=flat-square) ![Archive streak: 1 days](https://img.shields.io/badge/Archive%20streak-1%20days-087f5b?style=flat-square)
+Filter by problem name, difficulty, or language in the explorer. For a quick find on this page, use **Ctrl+F**.
 
-Counts below track files and submissions recorded by this extension.
+| Problem | Difficulty | Solutions |
+| :--- | :--- | :--- |
+| Match Substring After Replacement | ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-b42350?style=flat-square) | [Java](match-substring-after-replacement/solution.java) |
+| Minimum Average Difference | ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-9a5b08?style=flat-square) | [Java](minimum-average-difference/solution.java) |
+
+## Practice log
+
+![Problems: 2](https://img.shields.io/badge/Problems-2-6550c3?style=flat-square) ![Languages: 1](https://img.shields.io/badge/Languages-1-246895?style=flat-square) ![Archive streak: 1 day](https://img.shields.io/badge/Archive%20streak-1%20day-087f5b?style=flat-square)
+
+This section tracks the GitHub archive, not all LeetCode activity.
 
 ### Activity grid · last 5 weeks
 | Week of | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
@@ -32,12 +47,7 @@ Counts below track files and submissions recorded by this extension.
 | :--- | ---: | :--- |
 | Java | 2 | ▰▰▰▰▰▰▰▰ |
 
-### Solution library
-
-| Problem | Difficulty | Solutions |
-| :--- | :--- | :--- |
-| Match Substring After Replacement | ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-b42350?style=flat-square) | [Java](match-substring-after-replacement/solution.java) |
-| Minimum Average Difference | ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-9a5b08?style=flat-square) | [Java](minimum-average-difference/solution.java) |
+<!-- lc-pusher-records:explorer eyJyb3dzIjpbeyJzbHVnIjoibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50IiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQvc29sdXRpb24uamF2YSJ9XSwidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LHsic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZS9zb2x1dGlvbi5qYXZhIn1dLCJ0aXRsZSI6Ik1pbmltdW0gQXZlcmFnZSBEaWZmZXJlbmNlIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSJ9XX0= -->
 
 <!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSI6eyJ0aXRsZSI6Ik1pbmltdW0gQXZlcmFnZSBEaWZmZXJlbmNlIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSJ9LCJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQiOnsidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9fSwiZXZlbnRzIjp7IjIyMTM2NTg3OTQiOnsiZGF0ZSI6IjIwMjYtMTItMTAiLCJzbHVnIjoibWluaW11bS1hdmVyYWdlLWRpZmZlcmVuY2UifSwiMjIxMzY3MjMyNiI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSJ9LCIyMjEzNjc4NjAxIjp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNjc4OTI5Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9fSwicHJvZmlsZSI6eyJ1c2VybmFtZSI6IjI1QTM1QTA1MzUiLCJhbGwiOjMyOCwiZWFzeSI6MTY4LCJtZWRpdW0iOjExNSwiaGFyZCI6NDUsImRhdGUiOiIyMDI2LTEyLTEwIn19 -->
 <!-- lc-pusher:dashboard:end -->

@@ -1,17 +1,27 @@
 # Remove Invalid Parentheses
 
 <!-- lc-pusher:problem:start -->
-## Synced solutions
+## Problem brief
 
-[LeetCode problem](https://leetcode.com/problems/remove-invalid-parentheses/) · Hard
+[Open on LeetCode](https://leetcode.com/problems/remove-invalid-parentheses/) · **Hard** · **1** approach
+
+See the LeetCode problem for the statement and examples.
+
+## Approach comparison
+
+| Approach | Language | Time | Space |
+| :--- | :--- | :--- | :--- |
+| 1 · Original solution | Java | Pending | Pending |
+
+## Walkthroughs
 
 ### Java · [View solution](solution.java)
 
 #### Approach 1 · Original solution
 
-AI notes not generated yet. The saved code is linked above.
+Study notes pending. The accepted code is already saved in the solution file.
 
-<!-- lc-pusher-records:problem eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJub3RlcyI6e319 -->
+<!-- lc-pusher-records:problem eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJvdmVydmlldyI6IiIsIm5vdGVzIjp7fX0= -->
 <!-- lc-pusher:problem:end -->
 
 <details>

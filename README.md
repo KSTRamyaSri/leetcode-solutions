@@ -23,10 +23,11 @@ Filter by problem name, difficulty, or language in the explorer. For a quick fin
 | :--- | :--- | :--- |
 | Match Substring After Replacement | ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-b42350?style=flat-square) | [Java](match-substring-after-replacement/solution.java) |
 | Minimum Average Difference | ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-9a5b08?style=flat-square) | [Java](minimum-average-difference/solution.java), [Python](minimum-average-difference/solution.py) |
+| Sort Items by Groups Respecting Dependencies | ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-b42350?style=flat-square) | [Python](sort-items-by-groups-respecting-dependencies/solution.py) |
 
 ## Practice log
 
-![Problems: 2](https://img.shields.io/badge/Problems-2-6550c3?style=flat-square) ![Languages: 2](https://img.shields.io/badge/Languages-2-246895?style=flat-square) ![Archive streak: 1 day](https://img.shields.io/badge/Archive%20streak-1%20day-087f5b?style=flat-square)
+![Problems: 3](https://img.shields.io/badge/Problems-3-6550c3?style=flat-square) ![Languages: 2](https://img.shields.io/badge/Languages-2-246895?style=flat-square) ![Archive streak: 1 day](https://img.shields.io/badge/Archive%20streak-1%20day-087f5b?style=flat-square)
 
 This section tracks the GitHub archive, not all LeetCode activity.
 
@@ -37,7 +38,7 @@ This section tracks the GitHub archive, not all LeetCode activity.
 | 11/16 | · | · | · | · | · | · | · |
 | 11/23 | · | · | · | · | · | · | · |
 | 11/30 | · | · | · | · | · | · | · |
-| 12/07 | · | · | · | 🟩 2 |   |   |   |
+| 12/07 | · | · | · | 🟩 3 |   |   |   |
 
 🟪 1 problem · 🟩 2 or more · · no archive activity recorded. Future days are blank.
 
@@ -46,9 +47,9 @@ This section tracks the GitHub archive, not all LeetCode activity.
 | Language | Solution files | Relative count |
 | :--- | ---: | :--- |
 | Java | 2 | ▰▰▰▰▰▰▰▰ |
-| Python | 1 | ▰▰▰▰▱▱▱▱ |
+| Python | 2 | ▰▰▰▰▰▰▰▰ |
 
-<!-- lc-pusher-records:explorer eyJyb3dzIjpbeyJzbHVnIjoibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50IiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQvc29sdXRpb24uamF2YSJ9XSwidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LHsic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZS9zb2x1dGlvbi5qYXZhIn0seyJsYW5ndWFnZSI6IlB5dGhvbiIsInBhdGgiOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZS9zb2x1dGlvbi5weSJ9XSwidGl0bGUiOiJNaW5pbXVtIEF2ZXJhZ2UgRGlmZmVyZW5jZSIsImRpZmZpY3VsdHkiOiJNZWRpdW0ifV19 -->
+<!-- lc-pusher-records:explorer eyJyb3dzIjpbeyJzbHVnIjoibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50IiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQvc29sdXRpb24uamF2YSJ9XSwidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LHsic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIiwiZmlsZXMiOlt7Imxhbmd1YWdlIjoiSmF2YSIsInBhdGgiOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZS9zb2x1dGlvbi5qYXZhIn0seyJsYW5ndWFnZSI6IlB5dGhvbiIsInBhdGgiOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZS9zb2x1dGlvbi5weSJ9XSwidGl0bGUiOiJNaW5pbXVtIEF2ZXJhZ2UgRGlmZmVyZW5jZSIsImRpZmZpY3VsdHkiOiJNZWRpdW0ifSx7InNsdWciOiJzb3J0LWl0ZW1zLWJ5LWdyb3Vwcy1yZXNwZWN0aW5nLWRlcGVuZGVuY2llcyIsImZpbGVzIjpbeyJsYW5ndWFnZSI6IlB5dGhvbiIsInBhdGgiOiJzb3J0LWl0ZW1zLWJ5LWdyb3Vwcy1yZXNwZWN0aW5nLWRlcGVuZGVuY2llcy9zb2x1dGlvbi5weSJ9XSwidGl0bGUiOiJTb3J0IEl0ZW1zIGJ5IEdyb3VwcyBSZXNwZWN0aW5nIERlcGVuZGVuY2llcyIsImRpZmZpY3VsdHkiOiJIYXJkIn1dfQ== -->
 
-<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSI6eyJ0aXRsZSI6Ik1pbmltdW0gQXZlcmFnZSBEaWZmZXJlbmNlIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSJ9LCJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQiOnsidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9fSwiZXZlbnRzIjp7IjIyMTM2NTg3OTQiOnsiZGF0ZSI6IjIwMjYtMTItMTAiLCJzbHVnIjoibWluaW11bS1hdmVyYWdlLWRpZmZlcmVuY2UifSwiMjIxMzY3MjMyNiI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSJ9LCIyMjEzNjc4NjAxIjp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNjc4OTI5Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNzI4MTg1Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIn0sIjIyMTM3Mjg5NTkiOnsiZGF0ZSI6IjIwMjYtMTItMTAiLCJzbHVnIjoibWluaW11bS1hdmVyYWdlLWRpZmZlcmVuY2UifX0sInByb2ZpbGUiOnsidXNlcm5hbWUiOiIyNUEzNUEwNTM1IiwiYWxsIjozMjgsImVhc3kiOjE2OCwibWVkaXVtIjoxMTUsImhhcmQiOjQ1LCJkYXRlIjoiMjAyNi0xMi0xMCJ9fQ== -->
+<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSI6eyJ0aXRsZSI6Ik1pbmltdW0gQXZlcmFnZSBEaWZmZXJlbmNlIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSJ9LCJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQiOnsidGl0bGUiOiJNYXRjaCBTdWJzdHJpbmcgQWZ0ZXIgUmVwbGFjZW1lbnQiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LCJzb3J0LWl0ZW1zLWJ5LWdyb3Vwcy1yZXNwZWN0aW5nLWRlcGVuZGVuY2llcyI6eyJ0aXRsZSI6IlNvcnQgSXRlbXMgYnkgR3JvdXBzIFJlc3BlY3RpbmcgRGVwZW5kZW5jaWVzIiwiZGlmZmljdWx0eSI6IkhhcmQifX0sImV2ZW50cyI6eyIyMjEzNjU4Nzk0Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIn0sIjIyMTM2NzIzMjYiOnsiZGF0ZSI6IjIwMjYtMTItMTAiLCJzbHVnIjoibWluaW11bS1hdmVyYWdlLWRpZmZlcmVuY2UifSwiMjIxMzY3ODYwMSI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzY3ODkyOSI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzcyODE4NSI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSJ9LCIyMjEzNzI4OTU5Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1pbmltdW0tYXZlcmFnZS1kaWZmZXJlbmNlIn0sIjIyMTM3Mjk1NzIiOnsiZGF0ZSI6IjIwMjYtMTItMTAiLCJzbHVnIjoic29ydC1pdGVtcy1ieS1ncm91cHMtcmVzcGVjdGluZy1kZXBlbmRlbmNpZXMifX0sInByb2ZpbGUiOnsidXNlcm5hbWUiOiIyNUEzNUEwNTM1IiwiYWxsIjozMjgsImVhc3kiOjE2OCwibWVkaXVtIjoxMTUsImhhcmQiOjQ1LCJkYXRlIjoiMjAyNi0xMi0xMCJ9fQ== -->
 <!-- lc-pusher:dashboard:end -->

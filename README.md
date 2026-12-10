@@ -27,7 +27,7 @@ Open **LeetCode Pusher → Open extension → Full solution history** to search 
 
 ## Practice log
 
-![Problems: 3](https://img.shields.io/badge/Problems-3-6550c3?style=flat-square) ![Languages: 2](https://img.shields.io/badge/Languages-2-246895?style=flat-square) ![Archive streak: 1 day](https://img.shields.io/badge/Archive%20streak-1%20day-087f5b?style=flat-square)
+![Problems: 3](https://img.shields.io/badge/Problems-3-574b93?style=flat-square) ![Languages: 2](https://img.shields.io/badge/Languages-2-26715c?style=flat-square) ![Archive streak: 1 day](https://img.shields.io/badge/Archive%20streak-1%20day-087f5b?style=flat-square)
 
 This section tracks the GitHub archive, not all LeetCode activity.
 

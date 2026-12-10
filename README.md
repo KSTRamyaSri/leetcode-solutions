@@ -3,13 +3,15 @@
 <!-- lc-pusher:dashboard:start -->
 ## LeetCode progress
 
-**Problems archived:** 1
+![Problems: 1](https://img.shields.io/badge/Problems-1-6550c3?style=flat-square) ![Languages: 1](https://img.shields.io/badge/Languages-1-246895?style=flat-square) ![Current streak: 1 days](https://img.shields.io/badge/Current%20streak-1%20days-087f5b?style=flat-square)
 
-**Current daily streak (since installing v5.1):** 1
+A study log of accepted solutions, grouped by problem. Streaks count days recorded by the extension.
+
+### Solution library
 
 | Problem | Difficulty | Solutions |
 | --- | --- | --- |
-| Minimum Average Difference | Medium | [Java](minimum-average-difference/solution.java) |
+| Minimum Average Difference | ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-9a5b08?style=flat-square) | [Java](minimum-average-difference/solution.java) |
 
 ### Daily progress since installing v5.1
 

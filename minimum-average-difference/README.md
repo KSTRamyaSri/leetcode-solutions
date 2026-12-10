@@ -3,7 +3,9 @@
 <!-- lc-pusher:problem:start -->
 ## Problem brief
 
-[Open on LeetCode](https://leetcode.com/problems/minimum-average-difference/) · **Medium** · **2** approaches
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-9a5b08?style=flat-square) ![Approaches: 2](https://img.shields.io/badge/Approaches-2-6550c3?style=flat-square) ![Languages: 1](https://img.shields.io/badge/Languages-1-246895?style=flat-square)
+
+[Open on LeetCode](https://leetcode.com/problems/minimum-average-difference/) · **2** approaches · [Compare approaches](#approach-comparison) · [Read the walkthroughs](#walkthroughs)
 
 Given an integer array nums, find the index where the absolute difference between the integer average of the first i + 1 elements and the integer average of the remaining elements is minimized. If there are ties, return the smallest index.
 
@@ -44,6 +46,16 @@ flowchart TD
   step5["Update minDiff and minIndex if the current absolute difference is strictly less than minDi"]
   finish(["Done"])
   start --> step0 --> step1 --> step2 --> step3 --> step4 --> step5 --> finish
+  classDef bookend fill:#c4f7e7,stroke:#268c75,color:#16372f,stroke-width:2px
+  classDef lavender fill:#e9e3ff,stroke:#8269cc,color:#312354,stroke-width:2px
+  classDef sky fill:#dcf0ff,stroke:#4d87b5,color:#203952,stroke-width:2px
+  class start,finish bookend
+  class step0 lavender
+  class step1 sky
+  class step2 lavender
+  class step3 sky
+  class step4 lavender
+  class step5 sky
 ```
 
 **Trade-off**
@@ -78,6 +90,16 @@ flowchart TD
   step5["Update minIndex if the current absolute difference is strictly less than minDiff."]
   finish(["Done"])
   start --> step0 --> step1 --> step2 --> step3 --> step4 --> step5 --> finish
+  classDef bookend fill:#c4f7e7,stroke:#268c75,color:#16372f,stroke-width:2px
+  classDef lavender fill:#e9e3ff,stroke:#8269cc,color:#312354,stroke-width:2px
+  classDef sky fill:#dcf0ff,stroke:#4d87b5,color:#203952,stroke-width:2px
+  class start,finish bookend
+  class step0 lavender
+  class step1 sky
+  class step2 lavender
+  class step3 sky
+  class step4 lavender
+  class step5 sky
 ```
 
 **Trade-off**

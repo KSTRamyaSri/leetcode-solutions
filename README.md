@@ -3,7 +3,7 @@
 <!-- lc-pusher:dashboard:start -->
 ## LeetCode progress
 
-**Problems archived:** 4
+**Problems archived:** 5
 
 **Current daily streak (since installing v5.1):** 1
 
@@ -11,6 +11,7 @@
 | --- | --- | --- |
 | Match Substring After Replacement | Unknown | [Java](match-substring-after-replacement/solution.java) |
 | Median of Two Sorted Arrays | Hard | [Java](median-of-two-sorted-arrays/solution.java) |
+| Minimum Average Difference | Unknown | [Java](minimum-average-difference/solution.java) |
 | Remove Invalid Parentheses | Hard | [Java](remove-invalid-parentheses/solution.java) |
 | Two Sum | Unknown | [Python](two-sum/solution.py) |
 
@@ -18,9 +19,9 @@
 
 | Date | Problems solved | Problems |
 | --- | --- | --- |
-| 2026-12-10 | 1 | Match Substring After Replacement |
+| 2026-12-10 | 2 | Match Substring After Replacement, Minimum Average Difference |
 
-<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtZWRpYW4tb2YtdHdvLXNvcnRlZC1hcnJheXMiOnsidGl0bGUiOiJNZWRpYW4gb2YgVHdvIFNvcnRlZCBBcnJheXMiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LCJyZW1vdmUtaW52YWxpZC1wYXJlbnRoZXNlcyI6eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQifSwibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50Ijp7InRpdGxlIjoiTWF0Y2ggU3Vic3RyaW5nIEFmdGVyIFJlcGxhY2VtZW50IiwiZGlmZmljdWx0eSI6IlVua25vd24ifX0sImV2ZW50cyI6eyIyMjEzNjIwMjk3Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNjIxNDUwIjp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNjIyNDcyIjp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9LCIyMjEzNjUxODg3Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9fX0= -->
+<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtZWRpYW4tb2YtdHdvLXNvcnRlZC1hcnJheXMiOnsidGl0bGUiOiJNZWRpYW4gb2YgVHdvIFNvcnRlZCBBcnJheXMiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LCJyZW1vdmUtaW52YWxpZC1wYXJlbnRoZXNlcyI6eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQifSwibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50Ijp7InRpdGxlIjoiTWF0Y2ggU3Vic3RyaW5nIEFmdGVyIFJlcGxhY2VtZW50IiwiZGlmZmljdWx0eSI6IlVua25vd24ifSwibWluaW11bS1hdmVyYWdlLWRpZmZlcmVuY2UiOnsidGl0bGUiOiJNaW5pbXVtIEF2ZXJhZ2UgRGlmZmVyZW5jZSIsImRpZmZpY3VsdHkiOiJVbmtub3duIn19LCJldmVudHMiOnsiMjIxMzYyMDI5NyI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzYyMTQ1MCI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzYyMjQ3MiI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzY1MTg4NyI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtYXRjaC1zdWJzdHJpbmctYWZ0ZXItcmVwbGFjZW1lbnQifSwiMjIxMzY1NDc3OCI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJtaW5pbXVtLWF2ZXJhZ2UtZGlmZmVyZW5jZSJ9fX0= -->
 <!-- lc-pusher:dashboard:end -->
 
 <details>

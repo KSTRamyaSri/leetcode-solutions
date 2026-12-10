@@ -1,5 +1,24 @@
 # Remove Invalid Parentheses
 
+<!-- lc-pusher:problem:start -->
+## Synced solutions
+
+[LeetCode problem](https://leetcode.com/problems/remove-invalid-parentheses/) · Hard
+
+### Java · [View solution](solution.java)
+
+#### Approach 1 · Original solution
+
+AI notes not generated yet. The saved code is linked above.
+
+<!-- lc-pusher-records:problem eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJub3RlcyI6e319 -->
+<!-- lc-pusher:problem:end -->
+
+<details>
+<summary>Previous README (preserved)</summary>
+
+# Remove Invalid Parentheses
+
 - **Difficulty:** Hard
 - **LeetCode:** [https://leetcode.com/problems/remove-invalid-parentheses/submissions/2165319023/?envType=daily-question&envId=2026-10-07](https://leetcode.com/problems/remove-invalid-parentheses/submissions/2165319023/?envType=daily-question&envId=2026-10-07)
 - **First Added:** 07 October 2026
@@ -91,3 +110,5 @@ Solution code is stored in the language-specific solution file in this folder.
 ## History
 
 - 07 October 2026 — Accepted solution processed as ADD_NEW.
+
+</details>

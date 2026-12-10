@@ -3,21 +3,24 @@
 <!-- lc-pusher:dashboard:start -->
 ## LeetCode progress
 
-**Problems archived:** 3
+**Problems archived:** 4
 
-**Current daily streak (since installing v5.1):** 0
+**Current daily streak (since installing v5.1):** 1
 
 | Problem | Difficulty | Solutions |
 | --- | --- | --- |
+| Match Substring After Replacement | Unknown | [Java](match-substring-after-replacement/solution.java) |
 | Median of Two Sorted Arrays | Hard | [Java](median-of-two-sorted-arrays/solution.java) |
 | Remove Invalid Parentheses | Hard | [Java](remove-invalid-parentheses/solution.java) |
 | Two Sum | Unknown | [Python](two-sum/solution.py) |
 
 ### Daily progress since installing v5.1
 
-No new submissions recorded yet.
+| Date | Problems solved | Problems |
+| --- | --- | --- |
+| 2026-12-10 | 1 | Match Substring After Replacement |
 
-<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtZWRpYW4tb2YtdHdvLXNvcnRlZC1hcnJheXMiOnsidGl0bGUiOiJNZWRpYW4gb2YgVHdvIFNvcnRlZCBBcnJheXMiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LCJyZW1vdmUtaW52YWxpZC1wYXJlbnRoZXNlcyI6eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQifX0sImV2ZW50cyI6e319 -->
+<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJtZWRpYW4tb2YtdHdvLXNvcnRlZC1hcnJheXMiOnsidGl0bGUiOiJNZWRpYW4gb2YgVHdvIFNvcnRlZCBBcnJheXMiLCJkaWZmaWN1bHR5IjoiSGFyZCJ9LCJyZW1vdmUtaW52YWxpZC1wYXJlbnRoZXNlcyI6eyJ0aXRsZSI6IlJlbW92ZSBJbnZhbGlkIFBhcmVudGhlc2VzIiwiZGlmZmljdWx0eSI6IkhhcmQifSwibWF0Y2gtc3Vic3RyaW5nLWFmdGVyLXJlcGxhY2VtZW50Ijp7InRpdGxlIjoiTWF0Y2ggU3Vic3RyaW5nIEFmdGVyIFJlcGxhY2VtZW50IiwiZGlmZmljdWx0eSI6IlVua25vd24ifX0sImV2ZW50cyI6eyIyMjEzNjIwMjk3Ijp7ImRhdGUiOiIyMDI2LTEyLTEwIiwic2x1ZyI6Im1hdGNoLXN1YnN0cmluZy1hZnRlci1yZXBsYWNlbWVudCJ9fX0= -->
 <!-- lc-pusher:dashboard:end -->
 
 <details>

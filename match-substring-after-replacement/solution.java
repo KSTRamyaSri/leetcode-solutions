@@ -77,7 +77,7 @@ class Solution {
                 allowed.or(posInS[c]);
             }
 
-            // Shift left by j (equivalent to checking index i + j for start i)
+        
             BitSet shifted = allowed.get(j, n);
             validStarts.and(shifted);
 

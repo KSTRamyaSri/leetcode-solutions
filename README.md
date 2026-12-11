@@ -11,6 +11,8 @@ A study archive for revisiting working solutions and comparing approaches.
 
 [![LeetCode: 330 solved · 168 Easy · 117 Medium · 45 Hard](assets/leetcode-pusher-stats.svg)](https://leetcode.com/u/25A35A0535/)
 
+**LeetCode: 330 solved · 168 Easy · 117 Medium · 45 Hard**
+
 [@25A35A0535](https://leetcode.com/u/25A35A0535/) · All-time LeetCode totals · Snapshot 2026-12-11
 
 ## Solution library
